@@ -81,27 +81,14 @@ Sanjeevani/
 
 ## 🤝 How to Contribute
 
-We love contributions! Here is how you can contribute to this project:
+We love contributions! Whether you're a student, a friend, or an open-source contributor, we'd love your help.
 
-1. **Pull the latest changes:** Always make sure your code is up to date before starting.
-   ```bash
-   git pull origin main
-   ```
-2. **Create a new branch:** Make your changes in a separate branch. (e.g., `feature/new-button` or `fix/header-typo`)
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-3. **Make your changes:** Edit the code, save your files, and test them in your browser!
-4. **Commit your changes:** Save your progress with a descriptive message.
-   ```bash
-   git add .
-   git commit -m "Add a brief description of what you changed"
-   ```
-5. **Push your branch:** Send your code to the remote repository.
-   ```bash
-   git push origin feature/your-feature-name
-   ```
-6. **Open a Pull Request (PR):** Go to GitHub (or where the code is hosted) and click "Compare & pull request" to ask for your changes to be merged!
+👉 **[Please read our full Contributing Guide (CONTRIBUTING.md) here!](./CONTRIBUTING.md)** 👈
+
+It contains everything you need to know about:
+- What this project is and how it helps the world 🌍
+- What kind of solutions we accept (Bug fixes, UI improvements, etc.) 💡
+- A step-by-step beginner's guide to making your first Pull Request! 🛠️
 
 ---
 
