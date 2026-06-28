@@ -90,13 +90,57 @@ export default function FooterSection() {
                     >
                         samaypowade1@gmail
                     </a>
+                    <div className="flex gap-5 justify-start lg:justify-end mt-4">
 
-                    <a href="https://www.linkedin.com/in/samay-p-103259269/" target="_blank" style={{ ...TEXT, fontSize: "0.65rem", fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase", textDecoration: "none", opacity: 0.55, transition: "opacity 0.2s" }}
-                        onMouseEnter={e => e.currentTarget.style.opacity = 1}
-                        onMouseLeave={e => e.currentTarget.style.opacity = 0.55}
-                    >
-                        LINKEDIN
-                    </a>
+    <a
+        href="https://github.com/Sanjeevaniai-in"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+            ...TEXT,
+            fontSize: "1.5rem",
+            opacity: 0.55,
+            transition: "all 0.25s ease",
+            display: "inline-block"
+        }}
+        onMouseEnter={(e) => {
+            e.currentTarget.style.opacity = 1;
+            e.currentTarget.style.transform = "scale(1.1)";
+        }}
+        onMouseLeave={(e) => {
+            e.currentTarget.style.opacity = 0.55;
+            e.currentTarget.style.transform = "scale(1)";
+        }}
+    >
+        <i className="ri-github-fill"></i>
+    </a>
+
+    <a
+        href="https://www.linkedin.com/in/samay-p-103259269/"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+            ...TEXT,
+            fontSize: "1.5rem",
+            opacity: 0.55,
+            transition: "all 0.25s ease",
+            display: "inline-block"
+        }}
+        onMouseEnter={(e) => {
+            e.currentTarget.style.opacity = 1;
+            e.currentTarget.style.transform = "scale(1.1)";
+        }}
+        onMouseLeave={(e) => {
+            e.currentTarget.style.opacity = 0.55;
+            e.currentTarget.style.transform = "scale(1)";
+        }}
+    >
+        <i className="ri-linkedin-box-fill"></i>
+    </a>
+
+</div>
+
+                   
                 </div>
             </div>
 
