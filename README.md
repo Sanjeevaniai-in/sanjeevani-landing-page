@@ -37,13 +37,12 @@ Before you begin, make sure you have **Node.js** installed on your computer.
 **1. Clone the repository**
 Download the code to your local machine. Open your terminal or command prompt and run:
 ```bash
-git clone <repository-url>
-cd Sanjeevani
+git clone https://github.com/Sanjeevaniai-in/sanjeevani-landing-page.git
+cd sanjeevani-landing-page
 ```
-*(Ask your instructor for the exact repository URL!)*
 
 **2. Install dependencies**
-We need to download the tools listed in the "Tech Stack" section. Run this command:
+We need to download the tools listed in the "Built With" section. Run this command:
 ```bash
 npm install
 ```
@@ -65,7 +64,7 @@ Open your web browser (like Chrome or Edge) and go to the link shown in your ter
 Here is a quick map of the project folder so you don't get lost!
 
 ```text
-Sanjeevani/
+sanjeevani-landing-page/
 ├── public/              # Static assets (images, icons) that don't need processing
 ├── src/                 # ⭐️ The main code lives here!
 │   ├── components/      # Reusable UI parts (buttons, cards, sections)
